@@ -36,6 +36,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: deploy
+          cname: englishwithlaboni.com
           # force_orphan creates a fresh branch with only the latest commit,
           # effectively removing all previous builds and history in that branch.
           force_orphan: true
