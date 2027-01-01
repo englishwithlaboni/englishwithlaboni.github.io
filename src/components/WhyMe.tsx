@@ -7,7 +7,9 @@ export function WhyMe() {
     'Lotus Valley International',
     'Apeejay School',
     'Mayoor School',
-    'Viswa Bharti',
+    'Ramagya School',
+    'Gyanshree School',
+    'Bal Bharati School',
   ];
 
   return (
@@ -49,7 +51,7 @@ export function WhyMe() {
                 <Users className="w-6 h-6 text-brand-rose-light shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-serif font-medium mb-2">Student &amp; Parent Favorite</h3>
-                  <p className="text-brand-cream/70">My calm demeanor and engaging live online lessons make me a highly recommended English tutor among parents and students across Delhi NCR and India.</p>
+                  <p className="text-brand-cream/70">My calm demeanor and engaging live online lessons make me a highly recommended English tutor among parents and students worldwide.</p>
                 </div>
               </div>
             </div>
@@ -69,8 +71,36 @@ export function WhyMe() {
               ))}
             </div>
             <p className="mt-8 text-sm text-brand-teal/60 italic text-center">
-              ...and many more reputed schools &amp; universities across Delhi NCR and India.
+              ...and many more reputed schools &amp; universities across Delhi NCR, India, and worldwide.
             </p>
+          </div>
+        </div>
+
+        {/* Classroom moment with students */}
+        <div className="mt-16 lg:mt-20">
+          <div className="relative max-w-5xl mx-auto rounded-3xl overflow-hidden shadow-2xl border border-brand-cream/15 bg-brand-teal">
+            <div className="aspect-[16/9] w-full">
+              <picture>
+                <source srcSet="/images/students.webp" type="image/webp" />
+                <img
+                  src="/images/students.jpg"
+                  alt="Laboni celebrating Teachers' Day in the classroom with her smiling students"
+                  width={1600}
+                  height={901}
+                  loading="lazy"
+                  decoding="async"
+                  className="object-cover w-full h-full"
+                />
+              </picture>
+            </div>
+            <div className="bg-brand-cream/10 backdrop-blur-sm px-6 py-4 sm:px-8 sm:py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-t border-brand-cream/10">
+              <p className="font-serif text-lg sm:text-xl text-brand-cream">
+                Celebrating Teachers&rsquo; Day with Students
+              </p>
+              <p className="text-sm text-brand-cream/75">
+                Building warm, joyful classrooms where every learner feels confident and heard.
+              </p>
+            </div>
           </div>
         </div>
       </div>

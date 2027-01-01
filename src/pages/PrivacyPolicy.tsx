@@ -34,7 +34,7 @@ export function PrivacyPolicy() {
               1. Information We Collect
             </h2>
             <p>
-              English with Laboni is an informational website for live online English tutoring services for students across India and Delhi NCR. We do not store personal data on any backend server. When you choose to contact us via the inquiry form, WhatsApp, phone, or email, you voluntarily provide details such as your name, phone number, student grade/board, and message.
+              English with Laboni is an informational website for live online English tutoring services for students worldwide. We do not store personal data on any backend server. When you choose to contact us via the inquiry form, WhatsApp, phone, or email, you voluntarily provide details such as your name, phone number, student grade/board, and message.
             </p>
           </section>
 

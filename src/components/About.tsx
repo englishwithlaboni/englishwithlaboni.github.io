@@ -29,21 +29,22 @@ export function About() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div className="relative">
-            <div className="aspect-[3/4] rounded-3xl overflow-hidden relative bg-brand-cream">
+            <div className="aspect-[3/4] rounded-3xl overflow-hidden relative bg-brand-cream shadow-lg">
               <picture>
-                <source srcSet="/images/about.webp" type="image/webp" />
+                <source srcSet="/images/reading.webp" type="image/webp" />
                 <img
-                  src="/images/about.png"
-                  alt="Portrait of Laboni, MA English, B.Ed. and CTET qualified English teacher"
-                  width={591}
-                  height={1143}
+                  src="/images/reading.jpg"
+                  alt="Laboni, MA English, B.Ed. and CTET qualified English teacher reading a book"
+                  width={1086}
+                  height={1448}
                   loading="lazy"
                   decoding="async"
                   className="object-cover w-full h-full"
                 />
               </picture>
-              <div className="absolute inset-0 bg-brand-teal/10 mix-blend-multiply" />
+              <div className="absolute inset-0 bg-brand-teal/5 mix-blend-multiply" />
             </div>
+
             {/* Decorative element */}
             <div className="absolute -bottom-8 -right-8 w-48 h-48 bg-brand-rose-light rounded-full -z-10 blur-2xl opacity-60 pointer-events-none" aria-hidden="true" />
             <div className="absolute -top-8 -left-8 w-32 h-32 bg-brand-lilac rounded-full -z-10 blur-2xl opacity-60 pointer-events-none" aria-hidden="true" />

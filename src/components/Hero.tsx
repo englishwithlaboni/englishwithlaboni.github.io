@@ -26,7 +26,7 @@ export function Hero() {
               Master English with <span className="text-brand-rose italic">Confidence</span> &amp; <span className="text-brand-lilac italic">Clarity</span>
             </h1>
             <p className="text-lg text-brand-teal/80 mb-8 leading-relaxed max-w-xl">
-              Live, interactive online English tuition for the 2027–28 session across India &amp; Delhi NCR. Tailored for CBSE, ICSE, ISC, IB, and BA English Honours students—building a rock-solid foundation in grammar, reading comprehension, creative writing, and literature analysis.
+              Live, interactive online English tuition for the 2027–28 session for students worldwide. Tailored for CBSE, ICSE, ISC, IB, IGCSE, and BA English Honours students—building a rock-solid foundation in grammar, reading comprehension, creative writing, and literature analysis.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -90,7 +90,7 @@ export function Hero() {
                   src="/images/hero.png"
                   alt="Laboni, experienced online English tutor for CBSE, ICSE, and BA English Honours"
                   width={864}
-                  height={1152}
+                  height={1148}
                   fetchPriority="high"
                   decoding="async"
                   className="object-cover w-full h-full"

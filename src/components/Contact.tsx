@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { Phone, Mail, MapPin, Send, MessageCircle, CheckCircle2 } from 'lucide-react';
+import { Phone, Mail, Globe, Send, MessageCircle, CheckCircle2 } from 'lucide-react';
 
 const GRADE_LABELS: Record<string, string> = {
   primary: 'Primary School (Classes 1–5)',
@@ -90,12 +90,12 @@ export function Contact() {
 
               <div className="flex items-center gap-6">
                 <div className="w-14 h-14 rounded-2xl bg-brand-teal/5 flex items-center justify-center shrink-0">
-                  <MapPin className="w-6 h-6 text-brand-teal" />
+                  <Globe className="w-6 h-6 text-brand-teal" />
                 </div>
                 <div>
                   <p className="text-sm font-medium text-brand-teal/60 mb-1">Mode of Classes</p>
                   <p className="text-xl font-serif font-medium text-brand-teal">
-                    Live Online (India &amp; Delhi NCR)
+                    Live Online (Worldwide)
                   </p>
                 </div>
               </div>

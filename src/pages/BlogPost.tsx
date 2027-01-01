@@ -28,6 +28,10 @@ export function BlogPost() {
         '@type': 'EducationalOrganization',
         name: 'English with Laboni',
         url: 'https://englishwithlaboni.github.io/',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://englishwithlaboni.github.io/images/logo-square.png',
+        },
       },
       mainEntityOfPage: {
         '@type': 'WebPage',

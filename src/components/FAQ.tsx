@@ -10,7 +10,7 @@ export const faqItems = [
   {
     question: 'How are the online English classes conducted for the 2027–28 session?',
     answer:
-      'For the 2027–28 academic session, classes are conducted primarily in live, interactive online mode—making it easy for students across Delhi NCR and India to learn from home without commute stress. Sessions include screen-shared literary texts, structured digital worksheets, live writing reviews, and personalized feedback in 1-on-1 or small batches.',
+      'For the 2027–28 academic session, classes are conducted in live, interactive online mode—allowing students anywhere in the world to learn from home with flexible scheduling. Sessions include screen-shared literary texts, structured digital worksheets, live writing reviews, and personalized feedback in 1-on-1 or small batches.',
   },
   {
     question: 'Do you offer specialized online coaching for BA English Honours students?',

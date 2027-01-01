@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, BookOpen, Phone } from 'lucide-react';
+import { Menu, X, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { cn } from '@/lib/utils';
 
@@ -29,18 +29,31 @@ export function Navbar() {
       aria-label="Primary Navigation"
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-        isScrolled ? 'bg-brand-cream/90 backdrop-blur-md shadow-sm py-4' : 'bg-transparent py-6'
+        isScrolled ? 'bg-brand-cream/95 backdrop-blur-md shadow-sm py-3' : 'bg-transparent py-5'
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
-          <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-full bg-brand-rose/10 flex items-center justify-center group-hover:bg-brand-rose/20 transition-colors">
-              <BookOpen className="w-5 h-5 text-brand-rose" />
+          <Link to="/" className="flex items-center gap-2.5 group">
+            <picture>
+              <source srcSet="/images/logo-mark.webp" type="image/webp" />
+              <img
+                src="/images/logo-mark.png"
+                alt=""
+                aria-hidden="true"
+                width={419}
+                height={419}
+                className="w-11 h-11 sm:w-12 sm:h-12 object-contain shrink-0 transition-transform duration-300 group-hover:scale-105"
+              />
+            </picture>
+            <div className="flex flex-col">
+              <span className="font-serif text-lg sm:text-xl font-semibold text-brand-teal leading-tight">
+                English with Laboni
+              </span>
+              <span className="text-[10px] sm:text-[11px] tracking-wider text-brand-rose font-medium leading-tight">
+                Grammar. Accuracy. Expression.
+              </span>
             </div>
-            <span className="font-serif text-xl font-semibold text-brand-teal">
-              English with Laboni
-            </span>
           </Link>
 
           {/* Desktop Nav */}

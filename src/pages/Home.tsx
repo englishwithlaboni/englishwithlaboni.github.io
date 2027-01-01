@@ -11,7 +11,7 @@ export function Home() {
   useSEO({
     title: 'English with Laboni | Online English Tuition for CBSE, ICSE & BA Honours (2027–28)',
     description:
-      'Live online English tuition for the 2027–28 session by Laboni (BA English Hons Topper, MA English, B.Ed., CTET). Interactive 1-on-1 & small-group classes for Grades 1–12 (CBSE, ICSE, ISC, IB) and BA English Honours students across Delhi NCR & India.',
+      'Live online English tuition for the 2027–28 session by Laboni (BA English Hons Topper, MA English, B.Ed., CTET). Interactive 1-on-1 & small-group classes for Grades 1–12 (CBSE, ICSE, ISC, IB, IGCSE) and BA English Honours students worldwide.',
     path: '/',
   });
 
