@@ -22,20 +22,20 @@ export function BlogPost() {
         '@type': 'Person',
         name: 'Laboni',
         jobTitle: 'English Educator & Tutor',
-        url: 'https://englishwithlaboni.github.io/#about',
+        url: 'https://englishwithlaboni.com/#about',
       },
       publisher: {
         '@type': 'EducationalOrganization',
         name: 'English with Laboni',
-        url: 'https://englishwithlaboni.github.io/',
+        url: 'https://englishwithlaboni.com/',
         logo: {
           '@type': 'ImageObject',
-          url: 'https://englishwithlaboni.github.io/images/logo-square.png',
+          url: 'https://englishwithlaboni.com/images/logo-square.png',
         },
       },
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': `https://englishwithlaboni.github.io/blog/${post.slug}`,
+        '@id': `https://englishwithlaboni.com/blog/${post.slug}`,
       },
       keywords: post.keywords.join(', '),
     };

@@ -9,7 +9,7 @@ interface SEOOptions {
   jsonLd?: Record<string, unknown>;
 }
 
-const SITE_URL = 'https://englishwithlaboni.github.io';
+const SITE_URL = 'https://englishwithlaboni.com';
 const DEFAULT_IMAGE = `${SITE_URL}/images/hero.png`;
 
 function setMetaTag(selector: string, attr: 'name' | 'property', key: string, content: string) {

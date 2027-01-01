@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://englishwithlaboni.github.io/sitemap.xml
+Sitemap: https://englishwithlaboni.com/sitemap.xml
